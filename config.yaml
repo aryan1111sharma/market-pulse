@@ -1,0 +1,49 @@
+watchlist:
+  indian:
+    - RELIANCE
+    - TCS
+    - HDFCBANK
+    - INFY
+    - WIPRO
+    - ICICIBANK
+    - SBIN
+    - BAJFINANCE
+    - ADANIENT
+    - HINDUNILVR
+    - TATAMOTORS
+    - MARUTI
+    - ZOMATO
+    - PAYTM
+    - NYKAA
+  us:
+    - AAPL
+    - TSLA
+    - GOOGL
+    - MSFT
+    - NVDA
+    - AMZN
+    - META
+    - AMD
+    - PLTR
+    - RIVN
+
+scraping:
+  feeds:
+    - https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+    - https://www.moneycontrol.com/rss/MCtopnews.xml
+    - https://feeds.reuters.com/reuters/businessNews
+    - https://finance.yahoo.com/news/rssindex
+  max_articles_per_feed: 50
+
+scheduler:
+  interval_minutes: 30
+  morning_digest_time: "09:00"
+  timezone: "Asia/Kolkata"
+
+alerts:
+  buzz_threshold: 1.5
+  min_mentions_to_alert: 2
+
+sentiment:
+  model: "ProsusAI/finbert"
+  batch_size: 16
